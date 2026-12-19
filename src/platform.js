@@ -46,7 +46,9 @@ if (!cfg.supabaseUrl || !cfg.supabaseAnonKey) {
 
 async function boot() {
   const sb = createClient(cfg.supabaseUrl, cfg.supabaseAnonKey, {
-    auth: { persistSession: true, detectSessionInUrl: true, flowType: "pkce" },
+    // "implicit" lets a sign-in link work even when the email is opened on another
+    // device or browser (the "pkce" flow only works in the browser that asked).
+    auth: { persistSession: true, detectSessionInUrl: true, flowType: "implicit" },
   });
   const {
     data: { session },
