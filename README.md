@@ -21,7 +21,7 @@ Without Supabase settings the site runs as a demo that keeps data in the browser
 ### 1. Create the database (Supabase)
 
 1. Sign up at [supabase.com](https://supabase.com) and create a new project. Pick the region closest to the Maldives (Singapore or Mumbai) and save the database password somewhere safe.
-2. Open **SQL Editor**, paste the whole of `supabase/migrations/20261219000000_init.sql`, and press **Run**.
+2. Open **SQL Editor** and run each file in `supabase/migrations/` in order: paste it in and press **Run**.
 3. Open **Project Settings → API** and copy the **Project URL** and the **anon / publishable key**. You need both in step 3. The anon key is safe to put in a website; the security rules protect the data. Never put the `service_role` key anywhere public.
 
 ### 2. Add the AI helper (optional but recommended)
