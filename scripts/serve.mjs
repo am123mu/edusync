@@ -1,0 +1,19 @@
+// Tiny static server for trying dist/ locally: http://localhost:5173
+import { createServer } from "node:http";
+import { readFile } from "node:fs/promises";
+import { extname, join, normalize } from "node:path";
+
+const types = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json" };
+const port = Number(process.env.PORT || 5173);
+createServer(async (req, res) => {
+  const path = decodeURIComponent(new URL(req.url, "http://x").pathname);
+  const file = join("dist", normalize(path === "/" ? "/index.html" : path).replace(/^(\.\.[/\\])+/, ""));
+  try {
+    const body = await readFile(file);
+    res.writeHead(200, { "Content-Type": types[extname(file)] || "application/octet-stream" });
+    res.end(body);
+  } catch {
+    res.writeHead(404);
+    res.end("Not found");
+  }
+}).listen(port, () => console.log(`EduSync on http://localhost:${port}`));

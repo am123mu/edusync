@@ -1,0 +1,28 @@
+/* Sign-in screen, account menu and people dialog added by platform.js */
+#gate{position:fixed;inset:0;z-index:9000;display:grid;place-items:center;padding:24px;background:linear-gradient(135deg,#6b1d2a,#11706b)}
+#gate[hidden]{display:none}
+.gcard{width:min(440px,100%);background:rgba(255,255,255,.94);color:#1d1d1f;border-radius:20px;padding:32px;box-shadow:0 20px 60px rgba(0,0,0,.25);font-family:Lexend,system-ui,sans-serif}
+.glogo{font-weight:700;font-size:22px;color:#6b1d2a;margin-bottom:16px}
+.gcard h1{font-size:20px;margin:0 0 8px}
+.gcard p{line-height:1.5;margin:0 0 16px;color:#444}
+.gcard input,.pform input,.pform select{width:100%;box-sizing:border-box;padding:12px;border:1px solid #ccc;border-radius:10px;font:inherit;margin-bottom:12px}
+.gbtn{display:inline-block;padding:11px 18px;border:0;border-radius:10px;background:#6b1d2a;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+.gbtn.ghost{background:transparent;color:#6b1d2a;border:1px solid #6b1d2a}
+.glink{background:none;border:0;color:#6b1d2a;text-decoration:underline;cursor:pointer;font:inherit;padding:0}
+.gmsg{min-height:1.2em;font-size:14px}
+.gcard details{margin:8px 0 16px}.gcard summary{cursor:pointer;margin-bottom:12px;color:#6b1d2a}
+.acct{position:fixed;right:16px;top:72px;z-index:8000;font-family:Lexend,system-ui,sans-serif;font-size:14px}
+.acct[hidden]{display:none}
+.acct-menu{min-width:240px;display:flex;flex-direction:column;gap:6px;padding:14px;border-radius:14px;background:#fff;color:#1d1d1f;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.acct-who{font-weight:600;word-break:break-all}
+.acct-menu button{text-align:left;background:none;border:0;padding:6px 4px;font:inherit;cursor:pointer;border-radius:6px}
+.acct-menu button:hover{background:#f2f2f2}
+.acct-school{font-weight:600}
+.pdlg{position:fixed;inset:0;z-index:9500;background:rgba(0,0,0,.4);display:grid;place-items:center;padding:16px;font-family:Lexend,system-ui,sans-serif}
+.pbox{width:min(760px,100%);max-height:90vh;overflow:auto;background:#fff;color:#1d1d1f;border-radius:18px;padding:24px}
+.pbox h2{margin:0 0 8px}.pmut{color:#555;line-height:1.5}
+.pform{display:grid;grid-template-columns:2fr 1fr 2fr auto;gap:8px;align-items:start}
+.pform input,.pform select{margin:0}
+.ptab{width:100%;border-collapse:collapse;font-size:14px}.ptab th,.ptab td{text-align:left;padding:8px;border-bottom:1px solid #eee}
+.pinv td{color:#666}.prow{display:flex;justify-content:flex-end;margin-top:16px}
+@media(max-width:700px){.pform{grid-template-columns:1fr}}

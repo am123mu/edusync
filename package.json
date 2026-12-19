@@ -1,0 +1,17 @@
+{
+  "name": "edusync",
+  "private": true,
+  "version": "0.1.0",
+  "description": "EduSync school management platform for Maldivian schools",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.120.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
